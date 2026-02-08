@@ -1,0 +1,21 @@
+#datasets & zip files
+*.zip
+data/
+dataset/
+datasets/
+
+#Ignore documents
+*.docs
+*.pdf
+*.pptx
+
+#Images & videos
+*.jpg
+*.jpeg
+*.png
+*.mp4
+
+#Python cache
+__pycache__/
+
+
